@@ -1,0 +1,50 @@
+Student Management Database 
+
+      1).  create database StudentManagement;
+
+      2)   use StudentManagement;
+
+      3)   create table Students(studentID int    primary key auto_increment, name varchar[10], gender varchar[6],age int ,grade varchar[2], mathscore int , sciencescore int , englishscore int);
+
+      4).  insert into Students
+(name, gender, age, grade, mathscore, sciencescore, englishscore)
+VALUES
+('Rahul', 'Male', 18, 'A', 85, 78, 90),
+
+('Ananya', 'Female', 17, 'A', 92, 88, 95),
+
+('Ravi', 'Male', 18, 'B', 70, 65, 72),
+
+('Sneha', 'Female', 17, 'A', 89, 91, 87),
+
+('Arjun', 'Male', 19, 'C', 60, 58, 66),
+
+('Priya', 'Female', 18, 'B', 75, 82, 79),
+
+('Kiran', 'Male', 17, 'A', 95, 93, 96),
+
+('Megha', 'Female', 18, 'B', 68, 74, 70),
+
+('Varun', 'Male', 19, 'C', 55, 61, 59),
+
+('Divya', 'Female', 17, 'A', 90, 94, 92);
+
+
+    5).  SELECT * from Students;
+
+    6).  SELECT  AVG(mathscore) AS avg_mathscore,  AVG(sciencescore) AS avg_sciencescore, AVG(englishscore AS avg_englishscore FROM Students;
+
+   7).  SELECT * (mathscore+sciencescore+englishscore) as total_marks from Students;
+
+    8). SELECT max (total_marks) as topper from Students;
+    
+    9).  SELECT grade, COUNT(*) AS total_student FROM Students GROUP BY grade;
+
+   9).  SELECT  gender, AVG(mathscore + sciencescore + englishscore) AS average_totalscore
+FROM Students GROUP BY gender;
+
+
+    10).  SELECT * FROM Students WHERE mathscore > 80;
+
+
+     11). UPDATE Students SET grade = 'A' WHERE studentID = 3;
